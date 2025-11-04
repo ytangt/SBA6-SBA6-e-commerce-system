@@ -1,0 +1,7 @@
+### Reflection
+
+In developing the e-commerce-system project, I applied several TypeScript features and object-oriented programming (OOP) principles to structure the application. I used classes to define the Product model with properties such as id, title, price, and discountPercentage. The class also included methods like displayDetails() and getPriceWithDiscount(), which demonstrate encapsulation by keeping the product-related logic within the class itself. TypeScript’s type annotations and interfaces were particularly useful in ensuring type safety across modules, making the code easier to debug and maintain.
+
+One of the main challenges I encountered was managing asynchronous operations while fetching product data from the DummyJSON API. Initially, I struggled with handling Promises, but I overcame this by refactoring the code to use async/await, which made the flow of data retrieval much clearer and easier to follow. 
+
+Error handling was another key part of the project. I implemented a custom ApiError class and used try/catch blocks to handle errors gracefully in asynchronous functions. I also added an errorHandler utility to centralize error management and improve consistency. This experience deepened my understanding of how TypeScript’s strict type system and OOP principles can enhance reliability and readability when working with asynchronous JavaScript applications.
